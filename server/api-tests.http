@@ -1,0 +1,35 @@
+### 1. CREA UN NUOVO ARTICOLO
+# Questa richiesta invia dati al nostro endpoint POST
+POST http://localhost:5000/api/articles
+Content-Type: application/json
+
+{
+    "title": "Un'Introduzione a Node.js",
+    "authors": ["John Doe", "Jane Smith"],
+    "abstract": "Questo articolo esplora i concetti fondamentali di Node.js e del suo ecosistema.",
+    "publicationDate": "2024-05-15"
+}
+###
+### 2. OTTIENI TUTTI GLI ARTICOLI
+# Questa richiesta chiama il nostro endpoint GET
+GET http://localhost:5000/api/articles
+
+###
+### 3. OTTIENI UN SINGOLO ARTICOLO
+GET http://localhost:5000/api/articles/688a28463167e8d971f9fac5
+
+
+###
+### 4. AGGIORNA UN ARTICOLO
+PUT http://localhost:5000/api/articles/688a28463167e8d971f9fac5
+Content-Type: application/json
+
+{
+    "title": "Un'Introduzione a Node.js (Versione Aggiornata)",
+    "abstract": "Questa è la versione rivista e corretta dell'articolo."
+}
+
+
+###
+### 5. CANCELLA UN ARTICOLO
+DELETE http://localhost:5000/api/articles/688a28463167e8d971f9fac5
